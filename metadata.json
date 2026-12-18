@@ -1,0 +1,6 @@
+{
+  "name": "LearnMate AI",
+  "description": "Intelligent Study Material Generator — Transform YouTube lectures, Google Drive documents, and PDFs into structured notes, diagrams, MCQs, summaries, and exam prep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
